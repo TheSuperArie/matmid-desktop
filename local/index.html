@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מתמיד - לוח הספקים (מצב מקומי)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><img src="../assets/icon.png" alt=""><span>הספקים</span><em>מצב מקומי · שמור במחשב הזה</em></div>
+  <nav>
+    <button id="online" class="btn ghost small">התחבר עם גוגל</button>
+    <button id="settings" class="icon-btn" title="הגדרות התראות">⚙</button>
+    <button id="bell" class="icon-btn bell" title="התראות">🔔<span id="bellCount" hidden></span></button>
+  </nav>
+</header>
+<main id="main"></main>
+<dialog id="dialog"></dialog>
+<div id="toast" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

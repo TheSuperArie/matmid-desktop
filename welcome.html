@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ברוך הבא למתמיד</title>
+<style>
+  body { margin: 0; height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: hsl(38 26% 92%); color: hsl(222 24% 22%); font-family: "Segoe UI", Arial, sans-serif; }
+  .box { text-align: center; max-width: 640px; padding: 20px; }
+  img { width: 88px; border-radius: 22px; }
+  h1 { font-family: "Frank Ruhl Libre", "David", Georgia, serif; font-size: 38px; margin: 14px 0 6px; }
+  p.lead { color: hsl(222 10% 40%); margin: 0 0 30px; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  button { text-align: right; background: hsl(40 30% 96%); border: 1px solid hsl(36 18% 80%); border-radius: 18px; padding: 22px;
+           cursor: pointer; font: inherit; color: inherit; transition: border-color .2s, transform .2s; }
+  button:hover { border-color: hsl(38 52% 52%); transform: translateY(-2px); }
+  button b { display: block; font-size: 19px; margin-bottom: 6px; }
+  button span { color: hsl(222 10% 40%); font-size: 14px; line-height: 1.5; }
+  .rec { display: inline-block; margin-top: 10px; font-size: 12px; background: hsl(38 52% 52% / .15); color: hsl(38 52% 35%); padding: 2px 10px; border-radius: 99px; }
+  small { display: block; margin-top: 22px; color: hsl(222 10% 45%); }
+</style>
+</head>
+<body>
+<div class="box">
+  <img src="assets/icon.png" alt="">
+  <h1>ברוך הבא למתמיד</h1>
+  <p class="lead">לוח ההספקים שלך. איך תרצה להשתמש?</p>
+  <div class="opts">
+    <button onclick="go('online')"><b>התחברות עם גוגל</b>
+      <span>האתר המלא: מבחנים, דיבוק חברים וסנכרון בין מחשבים. צריך אינטרנט, והאתר צריך להיות פתוח בנטפרי.</span></button>
+    <button onclick="go('local')"><b>בלי חשבון, במחשב הזה</b>
+      <span>הספקים, יעדים, לוח שנה עברי והתראות. עובד בלי אינטרנט, הכל נשמר במחשב.</span>
+      <span class="rec">מומלץ לבדיקה ולמי שעובד אופליין</span></button>
+  </div>
+  <small>אפשר להחליף בכל רגע מהתפריט של האייקון ליד השעון.</small>
+</div>
+<script>
+  function go(mode) { window.matmidDesktop && window.matmidDesktop.setMode(mode); }
+</script>
+</body>
+</html>

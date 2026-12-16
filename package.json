@@ -1,0 +1,52 @@
+{
+  "name": "matmid-desktop",
+  "productName": "Matmid",
+  "version": "1.0.0",
+  "description": "מתמיד - לוח הספקים",
+  "author": "TheSuperArie",
+  "main": "main.js",
+  "scripts": {
+    "dist": "electron-builder --win dir --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "resedit": "^2.0.2"
+  },
+  "build": {
+    "appId": "com.superarie.matmid",
+    "productName": "Matmid",
+    "executableName": "Matmid",
+    "artifactName": "Matmid-Setup.${ext}",
+    "afterPack": "./build/set-icon.js",
+    "files": [
+      "main.js",
+      "preload.js",
+      "offline.html",
+      "welcome.html",
+      "local/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "dir",
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "shortcutName": "מתמיד",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "uninstallDisplayName": "מתמיד - לוח הספקים"
+    },
+    "electronLanguages": [
+      "he",
+      "en-US"
+    ]
+  }
+}
